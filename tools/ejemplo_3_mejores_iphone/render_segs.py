@@ -7,7 +7,7 @@ for n,(c,a,b) in enumerate(SEGS):
     if ONLY and n not in ONLY: continue
     D=b-a; N=round(D*30)
     z0,z1=(1.0,1.04) if n%2==0 else (1.02,1.06)
-    z=f"{z0}+({z1-z0})*on/{N}"
+    z=f"({z0}+({z1-z0})*on/{N})"+("*(1+0.10*pow(max(0,1-on/8),2))" if n in (2,4,5,7) else "")
     vf=f"fps=30,{TM},zoompan=z='{z}':x='(iw-iw/zoom)*0.5':y='(ih-ih/zoom)*0.30':d=1:s=1080x1920:fps=30,setsar=1"
     af=f"afade=t=in:d=0.015,afade=t=out:st={D-0.02:.3f}:d=0.02"
     cmd=["ffmpeg","-v","error","-y","-ss",str(a),"-i",f"dl/{c}.MOV","-t",f"{D:.3f}","-vf",vf,"-af",af,"-ar","48000","-ac","2",

@@ -54,4 +54,6 @@ Tiempos de cada clip original:
 5. Clip 5, 0,05–3,85.
 6. Clip 6, 0,05–5,95.
 
+v2 (sin logo): punch-in en los saltos de corte (10,6 · 17,9 · 21,3 · 27,2 s), flash suave en 12,8 y 24,6 s, y B-roll oficial de Apple (Newsroom, cámara del iPhone 14 Pro) en 31,75–33,25 s.
+
 Momentos destacados: título "Los 3 mejores iPhone para regalar", "Calidad precio", "Batería todo el día", título "Lo mejor para el final" y "Escribime" en el cierre.
