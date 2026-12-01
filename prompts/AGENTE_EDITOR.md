@@ -52,29 +52,40 @@ Después esperás mi respuesta. **No editás sin mi OK.**
 **Subtítulos**
 - Inter SemiBold blanca, 54 px, con sombra negra suave y sin recuadro.
 - Una línea de 1 a 4 palabras, al 62 % de la altura, sincronizada con mi voz.
-- Palabras clave en Inter Bold, apenas más grandes: modelos, números y datos. Pocas.
-- Escribí bien: voseo y ortografía, "Znor Importados", "Plan Canje", "iPhone".
-- Mientras hay un destacado en pantalla, ocultás el subtítulo.
+- **Palabras clave en Inter Bold, apenas más grandes y en color ámbar (#F2C14E)**: modelos, números y datos. Pocas, de 4 a 6 por video. Cada una lleva su efecto de sonido.
+- Escribí bien: voseo y ortografía, "Znor Importados", "Plan Canje", "iPhone", "IMEI".
+- Mientras hay un destacado en pantalla, ocultás el subtítulo. No repitas en el subtítulo lo que ya mostró un título.
 
 **Momentos destacados (4 a 6 por video)**
+- Fuente: **Futura Bold blanca**. Como no se puede descargar libre, usamos **Jost Bold**, que es casi igual. Llevan un **subrayado fino** que se dibuja de izquierda a derecha y un borde oscuro leve, solo si hace falta contraste. Si la frase es larga, va en dos líneas.
+- **Lista**: cada ítem aparece cuando lo digo y queda debajo del anterior.
+- **Oferta**: el número más grande y el plazo bien legible.
 - **Título**: fondo desenfocado y oscurecido, con el texto grande entrando palabra por palabra. Solo 2 o 3 por video, incluido el hook.
 - **Palabra grande**: sobre la imagen, a la altura del pecho, sin taparme la cara.
 - Que no aparezcan uno cada 3 segundos ni dos seguidos, salvo en el cierre.
 
 **Efectos de imagen (sutiles)**
-- Color natural y cálido, con la piel realista.
+- Color natural y cálido, con la piel realista. **Corregí la exposición clip por clip**: compará la pared, la frente y las cajas blancas en cada cambio de toma. Si algo se quema, bajá las altas luces hasta recuperar detalle.
 - Desenfoque y oscurecido para títulos.
 - Un **freeze frame** de 0,5 s, como mucho uno por video, solo si suma.
 - Un **pequeño temblor de zoom** en un dato fuerte, como mucho uno por video.
 
 **Tomas de apoyo (B-roll)**, en este orden de preferencia:
 1. Material mío: clips del local, de los equipos o de la oficina.
+   El primer recurso es **reencuadrar mis propios clips en 4K**: un primer plano del celular que tengo en la mano, por ejemplo la parte de atrás con la cámara, sin mostrar media cara. Queda nítido en 1080 y es material real.
 2. Imágenes o videos **oficiales de Apple** (apple.com / Apple Newsroom), solo para mostrar el producto o la función de la que hablo (por ejemplo, la cámara de 48 MP). Van como mucho 1,5 a 2 s, sin el logo de Apple como protagonista, y avisándome cuáles usaste.
 3. Nada más. **Pinterest, stock y fotos de otros no**: no sabemos de quién son, suelen traer marca de agua y nos pueden bajar el video. Tampoco imágenes generadas con IA.
 
 **Sonido**
 - Mi voz limpia, nivelada a -15 LUFS y siempre protagonista.
-- Efectos de sonido variados y bajos: whoosh en transiciones, golpe grave en títulos, clic o pop en palabras grandes y campanita en el cierre.
+- **Un efecto en cada destacado y en cada palabra clave**, sincronizado con la entrada del texto:
+  - **Clic**: pasos o datos (modelos, números).
+  - **Whoosh corto**: títulos y flashes.
+  - **Golpe grave**: frases fuertes.
+  - **Pop**: palabras grandes.
+  - **Ding o campanita**: cifras, ofertas y cierre.
+- Tienen que **escucharse en el parlante del celular**: con algo de medios y no solo graves, y bajando la voz un 25 % (unos 3 dB) durante unos 0,25 s en cada efecto. También van en la versión sin música.
+- Emparejá volumen y ecualización entre tomas.
 - Música suave y muy baja, que no tape la voz.
 
 **Cierre**
@@ -137,4 +148,8 @@ A CONFIRMAR: [FALTA] ... / (?) ...
 - Primero `fps=30`, después reescalar a 1620×2880 y aplicar `zoompan` con salida a 1080×1920. Así el zoom es suave y no tiembla.
 - Subtítulos y textos en ASS con libass. La sombra va en una capa negra aparte con `\blur`. Fuentes Inter en `fonts/`.
 - Efectos de sonido sintetizados con ffmpeg (`aevalsrc` o `anoisesrc`). No hace falta bajar nada.
+- Fuentes: Inter (github rsms/inter) y Jost Bold (fonts.googleapis.com/css2?family=Jost:wght@700, de donde sale el .ttf de gstatic).
+- Palabra clave en color: en el ASS, `\\1c&H4EC1F2&`, que es #F2C14E escrito en orden BGR. Va solo en la capa blanca; la capa de sombra queda negra.
+- Subrayado: un dibujo vectorial ASS (`\\p1`) de 5 px de alto, con `\\fscx0\\t(0,260,\\fscx100)`.
+- B-roll propio: `crop` sobre el original 4K (982×1746, unas 2,2 veces) siguiendo el celular, escalado a 1080×1920 y con el mismo color.
 - Ejemplo completo funcionando: `tools/ejemplo_3_mejores_iphone/`.
