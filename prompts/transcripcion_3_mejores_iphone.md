@@ -44,3 +44,14 @@ Y lo mejor para el final: iPhone 14 Pro. Sin dudas es el mejor equipo que sacó 
 Si estás interesado o interesada en alguno de estos 3 equipos o en algún otro, escribime, que nosotros te asesoramos.
 
 Duración estimada: unos 45 s.
+
+## Cortes usados en el primer corte (v1, 40,7 s)
+Tiempos de cada clip original:
+1. Clip 1, 4,40–8,30: segunda toma, la completa. Se sacó la primera ("En diciembre, estos son los tres mejores iPhone para regalar", 0–3,9).
+2. Clip 2, 2,20–8,95 + 17,95–20,15: de las tres tomas de "es muy bueno en calidad precio" queda la tercera.
+3. Clip 3, 1,38–6,45 + 9,50–12,95 + 13,40–16,65.
+4. Clip 4, 0,55–3,22 ("Y lo mejor para el final, iPhone 14 Pro") + 9,88–13,70: segunda toma de "sin dudas es el mejor equipo que sacó Apple", que sigue de corrido con "porque es el más equilibrado de todos".
+5. Clip 5, 0,05–3,85.
+6. Clip 6, 0,05–5,95.
+
+Momentos destacados: título "Los 3 mejores iPhone para regalar", "Calidad precio", "Batería todo el día", título "Lo mejor para el final" y "Escribime" en el cierre.
